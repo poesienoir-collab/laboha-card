@@ -1,0 +1,7 @@
+# Ne jamais publier la clé privée ni les sauvegardes
+*.pem
+*.bak.js
+licences-emises.csv
+node_modules/
+.DS_Store
+Thumbs.db
