@@ -34,7 +34,13 @@ Chaque style a 4 couleurs d'accent. Sans licence, les styles payants s'affichent
 
 ## Installation
 
-### Par la Marketplace de Home Assistant (2026.11 et plus)
+### En un clic (recommandé)
+
+[![Ouvrir dans votre Home Assistant](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=poesienoir-collab&repository=laboha-card&category=plugin)
+
+Le bouton ouvre la page LaboHA dans votre Home Assistant : appuyez sur **Télécharger**, rechargez la page (Ctrl + Maj + R), puis ajoutez la carte **LaboHA** à un tableau de bord.
+
+### Par la Marketplace, à la main (2026.11 et plus)
 
 1. **Paramètres** → **Marketplace** → menu ⋮ → **Ajouter depuis un lien**.
 2. Collez l'adresse de ce dépôt, type **Carte (dashboard)**.
